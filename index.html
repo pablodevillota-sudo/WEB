@@ -12,16 +12,15 @@
   <meta property="og:description" content="El patrocinio va más allá del adhesivo. Estrategia para marcas, equipos y pilotos.">
   <meta property="og:url" content="https://pablodevillota.es/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pablodevillota.es/assets/pablo-de-villota.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Inter:wght@400;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="sign" href="/">Pablo de Villota</a>
+      <a class="logo" href="/"><img src="/assets/logo/logo-piano.svg" alt="Pablo de Villota" width="190" height="42"></a>
       <nav class="nav">
         <a href="#servicios">Servicios</a>
         <a href="#sobre-mi">Sobre mí</a>
@@ -42,7 +41,7 @@
           <a class="btn" href="#contacto">Hablemos</a>
           <a class="btn ghost" href="#servicios">Qué hago</a>
         </div>
-        <div class="portrait" role="img" aria-label="Retrato de Pablo de Villota">Aquí irá tu foto</div>
+        <img class="portrait" src="/assets/pablo-de-villota.jpg" srcset="/assets/pablo-de-villota-960.jpg 960w, /assets/pablo-de-villota.jpg 1478w" sizes="(max-width: 820px) 100vw, 1072px" alt="Pablo de Villota en un circuito" width="1478" height="1000">
       </div>
     </section>
 
@@ -118,14 +117,18 @@
       <div class="wrap">
         <p class="label">Contacto</p>
         <p class="big">¿Tienes un proyecto en el deporte?</p>
-        <a class="btn" href="#contacto">Escríbeme</a>
+        <a class="btn" href="mailto:pablodevillota@gmail.com">pablodevillota@gmail.com</a>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/pablo-de-villota-/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/pablodevillota" target="_blank" rel="noopener">X</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <span class="sign">Pablo de Villota</span>
+      <img class="logo-foot" src="/assets/logo/logo-piano.svg" alt="Pablo de Villota" width="150" height="33">
       <span>© 2026 · pablodevillota.es</span>
     </div>
   </footer>
