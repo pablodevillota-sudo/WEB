@@ -1,15 +1,15 @@
 /* Pablo de Villota · rojo y blanco, serif de lectura y rótulos anchos */
 :root {
-  --night: #c4161c;
+  --night: #0a0a0b;
   --deep: #9e1016;
-  --azur: #c4161c;
-  --sky: #ffffff;
-  --mist: #f7f4f2;
+  --azur: #b8bcc2;
+  --sky: #dfe2e5;
+  --mist: #eceef0;
   --white: #ffffff;
-  --text: #1a1a1a;
-  --text-2: #5a5552;
-  --line: #e6dfda;
-  --line-dark: rgba(255, 255, 255, .28);
+  --text: #f2f3f4;
+  --text-2: #aeb2b8;
+  --line: rgba(255, 255, 255, .14);
+  --line-dark: rgba(255, 255, 255, .18);
   --radius: 2px;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --wide: "Michroma", "Arial Black", system-ui, sans-serif;
@@ -157,3 +157,39 @@ footer .brand { color: var(--mist); }
   .js .hero-grid > div > *, .js .figure, .js [data-reveal] { opacity: 1 !important; transform: none !important; animation: none !important; }
   .shader { transition: none; }
 }
+
+/* Tema carbono: todo sobre fibra de carbono; el rojo pasa a aluminio */
+:root {
+  --alu: repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, rgba(0,0,0,.04) 1px 3px), linear-gradient(180deg, #dcdfe2 0%, #a9adb2 55%, #c6c9cd 100%);
+  --ink: #16181b;
+}
+html { background: var(--night); }
+body { background: transparent; color: var(--text); }
+.shader { position: fixed; z-index: -1; }
+section.light, section.mist, section.dark, .hero { background: transparent; }
+section.mist { background: rgba(0, 0, 0, .38); }
+.top { background: var(--alu); color: var(--ink); border-bottom: 1px solid rgba(0, 0, 0, .25); }
+.nav a { color: #2a2d31; } .nav a:hover { color: #000; }
+.nav .lang { color: var(--ink); border-color: rgba(0, 0, 0, .35); }
+.nav .lang:hover { border-color: #000; }
+.top.stuck { box-shadow: 0 6px 24px rgba(0, 0, 0, .55); }
+footer { background: var(--alu); color: #2a2d31; border-top: 1px solid rgba(0, 0, 0, .25); }
+footer .brand { color: var(--ink); }
+.hero h1 em { color: var(--sky); }
+.lead { color: #c3c7cc; }
+.meta { color: var(--azur); }
+.btn { background: var(--alu); color: var(--ink); border-color: #e4e6e8; }
+.btn:hover { background: #f2f3f4; border-color: #fff; }
+.btn.ghost { background: transparent; color: var(--mist); border-color: rgba(255, 255, 255, .3); }
+.btn.ghost:hover { background: transparent; border-color: #fff; color: #fff; }
+.row { background: rgba(10, 10, 11, .72); border-color: var(--line); }
+.row:hover, .js .row.in:hover { border-color: var(--sky); box-shadow: 0 8px 28px rgba(0, 0, 0, .5); }
+.row .for { border-top-color: var(--line); }
+.thesis { border-left-color: var(--sky); }
+.about > div, .pieces, .thesis { text-shadow: 0 1px 12px rgba(0, 0, 0, .6); }
+.mail { border-bottom-color: var(--sky); }
+.mail:hover, .social a:hover { color: #fff; }
+.social a { color: var(--sky); }
+.figure img { filter: drop-shadow(0 14px 36px rgba(0, 0, 0, .7)); }
+a:focus-visible { outline-color: #fff; }
+.figure img { -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); }
