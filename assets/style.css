@@ -63,7 +63,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; }
 .btn.ghost { background: transparent; color: var(--mist); border-color: var(--line-dark); }
 .btn.ghost:hover { border-color: var(--sky); background: transparent; color: var(--white); }
 .portrait {
-  width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 60% 50%;
+  width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 48% 50%;
   -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
           mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
@@ -123,7 +123,7 @@ footer .brand { color: var(--mist); }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-grid > div { padding-bottom: 0; }
   .hero h1 { font-size: 44px; }
-  .portrait { aspect-ratio: 4 / 3; object-position: 62% 50%; }
+  .portrait { aspect-ratio: 4 / 3; object-position: 48% 20%; }
   section { padding: 72px 0; }
   h2 { font-size: 36px; line-height: 40px; margin-bottom: 32px; }
   .board { grid-template-columns: 1fr; }
