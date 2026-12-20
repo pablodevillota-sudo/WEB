@@ -18,6 +18,7 @@
   <link rel="preload" href="/assets/fonts/source-serif-4-normal-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <header class="top">
@@ -36,6 +37,7 @@
 
   <main>
     <section class="hero">
+      <canvas class="shader" data-gx=".78" data-gy=".5" aria-hidden="true"></canvas>
       <div class="wrap hero-grid">
         <div>
           <p class="meta">Sports sponsorship and motorsport</p>
@@ -46,33 +48,33 @@
             <a class="btn ghost" href="#servicios">What I do</a>
           </div>
         </div>
-        <img class="portrait" src="/assets/pablo-de-villota.jpg" srcset="/assets/pablo-de-villota-960.jpg 960w, /assets/pablo-de-villota.jpg 1200w" sizes="(max-width: 900px) 100vw, 568px" alt="Pablo de Villota with arms crossed in front of the Ricardo Tormo circuit" width="1200" height="631">
+        <div class="figure"><img src="/assets/pablo-recorte.webp" alt="Pablo de Villota with arms crossed in front of the Ricardo Tormo circuit" width="527" height="629" fetchpriority="high"></div>
       </div>
     </section>
 
     <section id="servicios" class="light">
       <div class="wrap">
-                <h2>What I do</h2>
+                <h2 data-reveal>What I do</h2>
         <div class="board">
-        <div class="row" id="management">
+        <div class="row" data-reveal style="--d:0ms" id="management">
           <span class="num">01</span>
           <h3>Management</h3>
           <p>Representation of drivers, riders and athletes: sponsorship, negotiation and career management, on two wheels and four.</p>
           <span class="for">Drivers and athletes</span>
         </div>
-        <div class="row" id="rutas">
+        <div class="row" data-reveal style="--d:80ms" id="rutas">
           <span class="num">02</span>
           <h3>Journeys</h3>
           <p>Premium driving expeditions across Spain, designed with a deep knowledge of motorsport and its circuits.</p>
           <span class="for">Supercar owners</span>
         </div>
-        <div class="row" id="consultoria">
+        <div class="row" data-reveal style="--d:0ms" id="consultoria">
           <span class="num">03</span>
           <h3>Consulting</h3>
           <p>Sponsorship strategy, from the first idea to activation and measuring the return.</p>
           <span class="for">Brands and sports properties</span>
         </div>
-        <div class="row" id="formacion">
+        <div class="row" data-reveal style="--d:80ms" id="formacion">
           <span class="num">04</span>
           <h3>Training</h3>
           <p>Courses, programmes and talks on sports sponsorship, personal branding and AI in the sports business.</p>
@@ -85,24 +87,24 @@
     <section id="trayectoria" class="mist">
       <div class="wrap about">
         <div>
-                    <h2>Background</h2>
+                    <h2 data-reveal>Background</h2>
         </div>
         <div>
-          <p>I have spent my whole career in the business of motorsport and sport, working with brands, circuits, teams and drivers. I have developed sponsorships in MotoGP and Formula 1, and I advise companies and institutions on their sports projects.</p>
+          <p data-reveal>I have spent my whole career in the business of motorsport and sport, working with brands, circuits, teams and drivers. I have developed sponsorships in MotoGP and Formula 1, and I advise companies and institutions on their sports projects.</p>
           <p>I write columns on the motorsport business, teach, and talk about sponsorship with real examples, not hot takes.</p>
-          <ul class="facts"><li><span>Columns</span>El Confidencial</li><li><span>Training</span>Sponsorship and the sports business</li><li><span>Languages</span>Spanish and English</li></ul>
+          <ul class="facts" data-reveal><li><span>Columns</span>El Confidencial</li><li><span>Training</span>Sponsorship and the sports business</li><li><span>Languages</span>Spanish and English</li></ul>
         </div>
       </div>
     </section>
 
     <section id="contenido" class="light">
       <div class="wrap">
-                <h2>Content</h2>
+                <h2 data-reveal>Content</h2>
         <div class="pieces">
-        <a class="piece" href="https://www.elconfidencial.com/" target="_blank" rel="noopener"><span class="kind">Columns</span><div><h3>El Confidencial</h3><p>Analysis of the motorsport and sports business (in Spanish).</p></div><span class="go" aria-hidden="true">→</span></a>
-        <div class="piece"><span class="kind">Talk</span><div><h3>La Fórmula Ganadora</h3><p>Formula 1 as the benchmark for the sports industry.</p></div><span></span></div>
+        <a class="piece" data-reveal href="https://www.elconfidencial.com/" target="_blank" rel="noopener"><span class="kind">Columns</span><div><h3>El Confidencial</h3><p>Analysis of the motorsport and sports business (in Spanish).</p></div><span class="go" aria-hidden="true">→</span></a>
+        <div class="piece" data-reveal><span class="kind">Talk</span><div><h3>La Fórmula Ganadora</h3><p>Formula 1 as the benchmark for the sports industry.</p></div><span></span></div>
         </div>
-        <div class="thesis">
+        <div class="thesis" data-reveal>
           <p class="meta">An idea I stand by</p>
           <p>Marlboro wasn’t the first, but it was the one that best understood that sponsorship was more than a sticker.</p>
         </div>
@@ -110,10 +112,11 @@
     </section>
 
     <section id="contacto" class="contact dark">
+      <canvas class="shader" data-gx=".85" data-gy=".2" aria-hidden="true"></canvas>
       <div class="wrap">
-                <h2>Tell me about your project</h2>
-        <a class="mail" href="mailto:pablodevillota@gmail.com">pablodevillota@gmail.com</a>
-        <div class="social">
+                <h2 data-reveal>Tell me about your project</h2>
+        <a class="mail" data-reveal href="mailto:pablodevillota@gmail.com">pablodevillota@gmail.com</a>
+        <div class="social" data-reveal style="--d:120ms">
           <a href="https://www.linkedin.com/in/pablo-de-villota-/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://x.com/pablodevillota" target="_blank" rel="noopener">X</a>
         </div>
@@ -127,6 +130,8 @@
       <span>© 2026 · pablodevillota.es</span>
     </div>
   </footer>
+  <script src="/assets/shader.js" defer></script>
+  <script src="/assets/anim.js" defer></script>
   <script src="/assets/music.js" defer></script>
 </body>
 </html>

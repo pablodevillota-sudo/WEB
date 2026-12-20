@@ -18,6 +18,7 @@
   <link rel="preload" href="/assets/fonts/source-serif-4-normal-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <header class="top">
@@ -36,6 +37,7 @@
 
   <main>
     <section class="hero">
+      <canvas class="shader" data-gx=".78" data-gy=".5" aria-hidden="true"></canvas>
       <div class="wrap hero-grid">
         <div>
           <p class="meta">Patrocinio deportivo y motorsport</p>
@@ -46,33 +48,33 @@
             <a class="btn ghost" href="#servicios">Qué hago</a>
           </div>
         </div>
-        <img class="portrait" src="/assets/pablo-de-villota.jpg" srcset="/assets/pablo-de-villota-960.jpg 960w, /assets/pablo-de-villota.jpg 1200w" sizes="(max-width: 900px) 100vw, 568px" alt="Pablo de Villota con los brazos cruzados frente al circuito Ricardo Tormo" width="1200" height="631">
+        <div class="figure"><img src="/assets/pablo-recorte.webp" alt="Pablo de Villota con los brazos cruzados frente al circuito Ricardo Tormo" width="527" height="629" fetchpriority="high"></div>
       </div>
     </section>
 
     <section id="servicios" class="light">
       <div class="wrap">
-                <h2>Qué hago</h2>
+                <h2 data-reveal>Qué hago</h2>
         <div class="board">
-        <div class="row" id="management">
+        <div class="row" data-reveal style="--d:0ms" id="management">
           <span class="num">01</span>
           <h3>Management</h3>
           <p>Representación de pilotos y deportistas: búsqueda de patrocinio, negociación y gestión de la carrera, en motos y en coches.</p>
           <span class="for">Pilotos y deportistas</span>
         </div>
-        <div class="row" id="rutas">
+        <div class="row" data-reveal style="--d:80ms" id="rutas">
           <span class="num">02</span>
           <h3>Rutas</h3>
           <p>Expediciones premium de conducción por España, diseñadas desde el conocimiento del motorsport y de sus circuitos.</p>
           <span class="for">Propietarios de superdeportivos</span>
         </div>
-        <div class="row" id="consultoria">
+        <div class="row" data-reveal style="--d:0ms" id="consultoria">
           <span class="num">03</span>
           <h3>Consultoría</h3>
           <p>Estrategia de patrocinio, del planteamiento a la activación y la medición del retorno.</p>
           <span class="for">Marcas y propiedades deportivas</span>
         </div>
-        <div class="row" id="formacion">
+        <div class="row" data-reveal style="--d:80ms" id="formacion">
           <span class="num">04</span>
           <h3>Formación</h3>
           <p>Clases, programas y conferencias sobre patrocinio deportivo, marca personal e inteligencia artificial en el negocio del deporte.</p>
@@ -85,24 +87,24 @@
     <section id="trayectoria" class="mist">
       <div class="wrap about">
         <div>
-                    <h2>Trayectoria</h2>
+                    <h2 data-reveal>Trayectoria</h2>
         </div>
         <div>
-          <p>Llevo toda mi carrera en el negocio del motor y del deporte, entre marcas, circuitos, equipos y pilotos. He trabajado en el desarrollo de patrocinios en MotoGP y en Fórmula 1, y asesoro a empresas e instituciones en sus proyectos deportivos.</p>
+          <p data-reveal>Llevo toda mi carrera en el negocio del motor y del deporte, entre marcas, circuitos, equipos y pilotos. He trabajado en el desarrollo de patrocinios en MotoGP y en Fórmula 1, y asesoro a empresas e instituciones en sus proyectos deportivos.</p>
           <p>Escribo columnas sobre el negocio del motor, doy clase y hablo de patrocinio sin polémica gratuita, con ejemplos reales.</p>
-          <ul class="facts"><li><span>Columnas</span>El Confidencial</li><li><span>Formación</span>Patrocinio y negocio del deporte</li><li><span>Idiomas</span>Español e inglés</li></ul>
+          <ul class="facts" data-reveal><li><span>Columnas</span>El Confidencial</li><li><span>Formación</span>Patrocinio y negocio del deporte</li><li><span>Idiomas</span>Español e inglés</li></ul>
         </div>
       </div>
     </section>
 
     <section id="contenido" class="light">
       <div class="wrap">
-                <h2>Contenido</h2>
+                <h2 data-reveal>Contenido</h2>
         <div class="pieces">
-        <a class="piece" href="https://www.elconfidencial.com/" target="_blank" rel="noopener"><span class="kind">Columnas</span><div><h3>El Confidencial</h3><p>Análisis del negocio del motor y del deporte.</p></div><span class="go" aria-hidden="true">→</span></a>
-        <div class="piece"><span class="kind">Conferencia</span><div><h3>La Fórmula Ganadora</h3><p>La Fórmula 1 como referente de la industria del deporte.</p></div><span></span></div>
+        <a class="piece" data-reveal href="https://www.elconfidencial.com/" target="_blank" rel="noopener"><span class="kind">Columnas</span><div><h3>El Confidencial</h3><p>Análisis del negocio del motor y del deporte.</p></div><span class="go" aria-hidden="true">→</span></a>
+        <div class="piece" data-reveal><span class="kind">Conferencia</span><div><h3>La Fórmula Ganadora</h3><p>La Fórmula 1 como referente de la industria del deporte.</p></div><span></span></div>
         </div>
-        <div class="thesis">
+        <div class="thesis" data-reveal>
           <p class="meta">Una idea que defiendo</p>
           <p>Marlboro no fue el primero, pero sí el que mejor entendió que el patrocinio iba más allá del adhesivo.</p>
         </div>
@@ -110,10 +112,11 @@
     </section>
 
     <section id="contacto" class="contact dark">
+      <canvas class="shader" data-gx=".85" data-gy=".2" aria-hidden="true"></canvas>
       <div class="wrap">
-                <h2>Cuéntame tu proyecto</h2>
-        <a class="mail" href="mailto:pablodevillota@gmail.com">pablodevillota@gmail.com</a>
-        <div class="social">
+                <h2 data-reveal>Cuéntame tu proyecto</h2>
+        <a class="mail" data-reveal href="mailto:pablodevillota@gmail.com">pablodevillota@gmail.com</a>
+        <div class="social" data-reveal style="--d:120ms">
           <a href="https://www.linkedin.com/in/pablo-de-villota-/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://x.com/pablodevillota" target="_blank" rel="noopener">X</a>
         </div>
@@ -127,6 +130,8 @@
       <span>© 2026 · pablodevillota.es</span>
     </div>
   </footer>
+  <script src="/assets/shader.js" defer></script>
+  <script src="/assets/anim.js" defer></script>
   <script src="/assets/music.js" defer></script>
 </body>
 </html>
