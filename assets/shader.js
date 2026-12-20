@@ -5,20 +5,27 @@
   var FS = '#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif\n' +
     'uniform vec2 r;uniform float t;uniform float sy;' +
     'float h(vec2 x){return fract(sin(dot(x,vec2(127.1,311.7)))*43758.5453);}' +
-    // relieve: la tela se ondula y se dobla
-    'float H(vec2 x){return .6*sin(x.x*.0042+t*.35+sin(x.y*.0031-t*.2)*1.7)+.4*sin(x.y*.0056-t*.28+x.x*.0021);}' +
-    'void main(){vec2 g=gl_FragCoord.xy;g.y=r.y-g.y+sy;' + // y hacia abajo + scroll
-    'float z=H(g);vec2 e=vec2(6.,0.);float hx=H(g+e)-z,hy=H(g+e.yx)-z;' +
-    'vec2 w=g+vec2(hy,-hx)*340.+vec2(0.,z*26.);' + // la trama sigue el pliegue
+    // relieve: la tela ondula como si ondease al viento
+    'float H(vec2 x){float a=.55*sin(x.x*.0050+t*.55+sin(x.y*.0034-t*.3)*2.1);float b=.35*sin(x.y*.0062-t*.42+x.x*.0026+sin(x.x*.0021+t*.2)*1.6);float c=.2*sin((x.x+x.y)*.0095+t*.7);return a+b+c;}' +
+    'void main(){vec2 g=gl_FragCoord.xy;g.y=r.y-g.y+sy;' +
+    'float z=H(g);vec2 e=vec2(5.,0.);float hx=H(g+e)-z,hy=H(g+e.yx)-z;' +
+    'vec2 w=g+vec2(hy,-hx)*420.+vec2(z*18.,z*34.);' + // la trama sigue los pliegues
     'vec2 p=w/8.;vec2 q=floor(p),f=fract(p);float tow=mod(floor((q.x+q.y)*.5),2.);' +
     'float prof=tow<.5?1.-pow(abs(2.*f.y-1.),2.):1.-pow(abs(2.*f.x-1.),2.);' +
-    // luz que barre, y brillo en las crestas de los pliegues
-    'float lt=t*.05;vec2 L=vec2(fract(lt)*1.8-.4,.45+.25*sin(lt*5.))*r;vec2 d0=(g-vec2(L.x,r.y-L.y+sy))/r.y;' +
-    'float sp=tow<.5?exp(-d0.x*d0.x*4.):.6*exp(-d0.y*d0.y*4.);' +
-    'float fold=clamp((hx*.8+hy*.5)*55.,-1.,1.);' +
-    'float c=.028+prof*(.04+.17*sp*(.6+.4*h(q)))+.05*exp(-dot(d0,d0)*2.5)+.07*max(fold,0.)*prof;' +
-    'c*=1.-.35*max(-fold,0.);' +
-    'gl_FragColor=vec4(vec3(c)*vec3(1.,1.,1.03),1.);}';
+    // normal de la superficie y barniz brillante (clearcoat) con dos luces que se mueven
+    'vec3 n=normalize(vec3(-hx*14.,-hy*14.,1.));' +
+    'vec3 V=vec3(0.,0.,1.);' +
+    'vec3 L1=normalize(vec3(cos(t*.23)*.8,.5+.3*sin(t*.17),.7));vec3 L2=normalize(vec3(-.7+.3*sin(t*.11),-.4,.6));' +
+    'float s1=pow(max(dot(n,normalize(L1+V)),0.),70.);float s2=pow(max(dot(n,normalize(L2+V)),0.),40.);' +
+    'float broad=pow(max(dot(n,normalize(L1+V)),0.),7.);' +
+    // brillo anisótropo de la fibra: cada hilo refleja según su dirección
+    'float an=tow<.5?abs(n.x):abs(n.y);' +
+    'float c=.022+prof*(.045+.5*an*.25)+prof*.34*s1*(.5+.5*an*4.)+.22*s2*prof+.04*broad;' +
+    'c*=.75+.25*prof;' +
+    'vec3 col=vec3(c)*vec3(.98,.99,1.04);' +
+    // franja de luz que cruza la pantalla, estilo estudio de coches
+    'float band=exp(-pow((g.x*.7+g.y*.5-sy*.5-fract(t*.03)*2600.+400.)/160.,2.));col+=vec3(.09,.095,.105)*band*prof;' +
+    'gl_FragColor=vec4(col,1.);}';
   function init(cv) {
     var gl = cv.getContext('webgl', { antialias: false, alpha: false });
     if (!gl) return;

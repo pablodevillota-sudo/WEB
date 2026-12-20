@@ -193,3 +193,10 @@ footer .brand { color: var(--ink); }
 .figure img { filter: drop-shadow(0 14px 36px rgba(0, 0, 0, .7)); }
 a:focus-visible { outline-color: #fff; }
 .figure img { -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); }
+/* Legibilidad sobre el shader */
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .38) 45%, transparent 72%); pointer-events: none; }
+.hero-grid > div:first-child { text-shadow: 0 2px 18px rgba(0, 0, 0, .85); }
+.btn, .btn.ghost { text-shadow: none; }
+.btn.ghost { background: rgba(0, 0, 0, .35); }
+@media (max-width: 900px) { .hero::before { background: linear-gradient(180deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .4) 60%, transparent 100%); } }
+.hero::before { -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent 100%); mask-image: linear-gradient(to bottom, #000 65%, transparent 100%); }
