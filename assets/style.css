@@ -111,18 +111,12 @@ a.piece:hover .go { transform: translateX(4px); }
 .social a { color: var(--sky); }
 .social a:hover { color: var(--white); }
 
-/* Música: reproductor pequeño (YouTube exige que el vídeo sea visible) */
-#bgm { position: fixed; left: 24px; bottom: 24px; width: 320px; height: 180px; border-radius: var(--radius); overflow: hidden; background: #000; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); z-index: 20; opacity: 0; transform: translateY(8px); transition: opacity 400ms var(--ease), transform 400ms var(--ease); pointer-events: none; }
-#bgm.on { opacity: 1; transform: none; pointer-events: auto; }
-#bgm[hidden] { display: none; }
-#bgm iframe { display: block; width: 100%; height: 100%; border: 0; }
-footer { background: var(--night); color: #ffd6d6; border-top: 1px solid var(--line-dark); padding: 32px 0 232px; font-size: 15px; line-height: 20px; }
+footer { background: var(--night); color: #ffd6d6; border-top: 1px solid var(--line-dark); padding: 32px 0 40px; font-size: 15px; line-height: 20px; }
 footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: center; }
 footer .brand { color: var(--mist); }
 
 @media (max-width: 900px) {
-  #bgm { left: 16px; bottom: 16px; width: 200px; height: 113px; }
-  footer { padding-bottom: 152px; }
+  
   .wrap { padding: 0 24px; }
   .nav a:not(.lang) { display: none; }
   .hero { padding: 56px 0 0; }
