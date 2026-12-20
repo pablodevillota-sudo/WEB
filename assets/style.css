@@ -52,7 +52,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; }
   font-weight: 400; font-size: clamp(44px, 6vw, 72px); line-height: 1.04; letter-spacing: -.01em;
   margin: 0 0 32px;
 }
-.hero h1 em { font-style: italic; color: var(--sky); }
+.hero h1 em { font-style: italic; color: #ff5a60; }
 .lead { font-size: 20px; line-height: 32px; color: #ffe6e6; margin: 0 0 40px; max-width: 34rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
@@ -63,7 +63,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; }
 .btn.ghost { background: transparent; color: var(--mist); border-color: var(--line-dark); }
 .btn.ghost:hover { border-color: var(--sky); background: transparent; color: var(--white); }
 .figure { position: relative; z-index: 1; justify-self: end; width: 100%; max-width: 480px; }
-.figure img { width: 100%; height: auto; display: block; filter: drop-shadow(0 12px 32px rgba(60, 0, 4, .35)); will-change: transform; }
+.figure img { width: 100%; height: auto; display: block; filter: drop-shadow(0 12px 32px rgba(0, 0, 0, .5)); will-change: transform; }
 
 /* Secciones */
 section { padding: 112px 0; }
